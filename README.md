@@ -273,7 +273,7 @@ WT 尽量把数据放在非系统盘（默认 `D:\WT`）：
 - 默认仓库：
   - Gitee：`https://gitee.com/mrl567/wt-work-table`
   - GitHub：`https://github.com/MrL666557/WT-Work-Table`
-- 检查顺序：同时请求 Gitee 与 GitHub 的 `update.json`（raw `master`/`main`），均失败或版本号更低时回退各自的 Releases API（`releases/latest`），最终取版本号最高的一个；
+- 更新源：可在「设置」→「软件更新」中选择 **自动（双源）**、**Gitee** 或 **GitHub**，选择会保存到 `update-config.json` 的 `source`；自动模式会同时请求两边并取版本号更高的结果；
 - 自动检查：每天启动约 6 秒后自动检查一次（同一天内不重复检查），发现新版本会弹出更新提示框，用户可选择「立即更新」或「暂不更新」；不会静默安装；
 - 下载并校验：支持 SHA-256 校验；`update-config.json` 配置了 Ed25519 `public_key` 时还会验证签名；
 - 安装：用户确认后复制更新助手 `wt-updater.exe` 到更新目录，结束 `wt.exe` 进程，备份当前 exe，解压新 `wt.exe` 并替换，启动新版本；失败自动回滚；
@@ -307,6 +307,7 @@ WT 尽量把数据放在非系统盘（默认 `D:\WT`）：
   "repo": "wt-work-table",
   "github_owner": "MrL666557",
   "github_repo": "WT-Work-Table",
+  "source": "auto",
   "update_urls": [],
   "public_key": "",
   "auto_check": true,
