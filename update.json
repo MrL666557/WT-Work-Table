@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "notes": "首次发布",
+  "publishedAt": "2026-12-28T05:21:19Z",
+  "channel": "stable",
+  "assets": {
+    "windows-x64": {
+      "url": "https://github.com/MrL666557/WT-Work-Table/releases/download/v0.2.0/wt-v0.2.0-windows-x64.zip",
+      "size": 17500012,
+      "sha256": "c0ba7dd0a497a118864cdd4fa3674067640c78df5178abefffda0d1ab21580a9",
+      "signature": ""
+    }
+  }
+}
