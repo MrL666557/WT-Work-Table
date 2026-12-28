@@ -121,6 +121,7 @@ D:\WT\plugins\
 | `wt.storage.get(key, default)` | 读取插件私有 KV 存储（按插件 id 隔离） |
 | `wt.storage.set(key, value)` | 写入插件私有 KV 存储，值会被 JSON 序列化 |
 | `wt.on(event, handler)` | 订阅事件（预留） |
+| `console.log / info / warn / error / debug` | 写入插件日志（等同于 `wt.log`） |
 
 ### 4.2 示例 plugin.js
 
@@ -145,7 +146,7 @@ wt.registerTool('add_todo', '新增一条待办', {
 > [!NOTE]
 > - 工具处理函数是同步的，返回对象 / 数组 / 字符串 / 数字即可，不要返回函数或 DOM 对象。
 > - 访问 `wt.storage`、`wt.call` 可能抛异常，用 `try/catch` 包住并 `wt.log` 记录。
-> - 不要使用 `fetch`、`require`、`import`、Node API，它们在内置引擎里不可用。
+> - 支持 `console.log` 等控制台方法，输出会进入插件日志；但仍不提供 `fetch`、`require`、`import` 与 Node API。
 
 ## 5. 权限模型
 
